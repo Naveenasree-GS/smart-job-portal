@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">JobPortal</a>
+            <nav class="nav">
+                <a href="login.html">Login</a>
+                <a href="register.html" class="btn-outline">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1>Find your next great opportunity</h1>
+                <p class="lead">Explore curated remote and onsite roles. Create an account and apply within minutes.</p>
+                <div class="hero-ctas">
+                    <a class="btn" href="register.html">Get Started</a>
+                    <a class="btn btn-ghost" href="login.html">Sign In</a>
+                    <button class="btn btn-primary browse-jobs" type="button">Browse Jobs</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© 2026 JobPortal — Built with care.</div>
+    </footer>
+
+    <!-- Jobs modal (hidden by default) -->
+    <div id="jobs-modal" class="jobs-modal" aria-hidden="true" role="dialog" aria-label="Job listings">
+        <div class="jobs-modal-content">
+            <button class="jobs-modal-close" aria-label="Close jobs list">×</button>
+            <h3>Available Jobs</h3>
+            <div class="jobs-modal-controls">
+                <input id="jobs-search" type="search" placeholder="Search jobs (title or company)" aria-label="Search jobs">
+            </div>
+            <div id="jobs-modal-list" class="jobs-grid"></div>
+        </div>
+    </div>
+
+    <div id="toasts" aria-live="polite" style="position:fixed;right:18px;bottom:18px;z-index:1400"></div>
+
+    <!-- Job details modal -->
+    <div id="job-details-modal" class="jobs-modal" aria-hidden="true" role="dialog" aria-label="Job details">
+        <div class="jobs-modal-content">
+            <button class="jobs-modal-close" aria-label="Close job details">×</button>
+            <h3 id="job-details-title"></h3>
+            <div id="job-details-company" style="color:#666; margin-bottom:12px"></div>
+            <div id="job-details-desc">No description available for this job.</div>
+            <div style="margin-top:14px;"><button id="job-details-apply" class="btn">Apply</button></div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

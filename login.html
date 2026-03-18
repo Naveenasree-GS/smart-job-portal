@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login — JobPortal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">JobPortal</a>
+            <nav class="nav">
+                <a href="register.html" class="btn-outline">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container" style="max-width:380px; margin-top:48px;">
+            <div class="login-container">
+                <h2>Welcome back</h2>
+                <form onsubmit="login(event)">
+                    <label>Username</label>
+                    <input type="text" id="username" placeholder="Username" required>
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <div style="display:flex; gap:10px; margin-top:12px;">
+                        <button type="submit">Sign In</button>
+                        <a class="btn btn-ghost" href="register.html">Create account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div id="toasts" aria-live="polite" style="position:fixed;right:18px;bottom:18px;z-index:1400"></div>
+    <script src="script.js"></script>
+</body>
+</html>

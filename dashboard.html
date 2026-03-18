@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard — JobPortal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">JobPortal</a>
+            <nav class="nav">
+                <a href="login.html">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Job Listings</h2>
+            <div id="jobs" class="jobs-grid"></div>
+            <h2 style="margin-top:28px">My Applications</h2>
+            <div id="my-applications" class="jobs-grid"></div>
+        </div>
+    </main>
+
+    <div id="toasts" aria-live="polite" style="position:fixed;right:18px;bottom:18px;z-index:1400"></div>
+    <script src="script.js"></script>
+</body>
+</html>
